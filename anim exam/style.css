@@ -1,0 +1,913 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: white;
+    overflow: hidden;
+  }
+  
+  .car {
+    position: absolute;
+    bottom: 30px;
+    left: 150px;
+    border: 5px solid transparent;
+    height: 500px;
+    width: 715px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: -2;
+  }
+  
+  .car .wheels {
+    position: absolute;
+    height: 170px;
+    width: 170px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: animate_wheel 1.7s linear infinite;
+  }
+  
+  @keyframes animate_wheel {
+    0% {
+      transform: rotate(0deg);
+    }
+  
+    100% {
+      transform: rotate(359deg);
+    }
+  }
+  
+  .wheels span {
+    position: absolute;
+    border: 5px solid black;
+    width: 160px;
+  }
+  
+  span:nth-child(1) {
+    transform: rotate(0deg);
+  }
+  
+  span:nth-child(2) {
+    transform: rotate(20deg);
+  }
+  
+  span:nth-child(3) {
+    transform: rotate(40deg);
+  }
+  
+  span:nth-child(4) {
+    transform: rotate(60deg);
+  }
+  
+  span:nth-child(5) {
+    transform: rotate(80deg);
+  }
+  
+  span:nth-child(6) {
+    transform: rotate(100deg);
+  }
+  
+  span:nth-child(7) {
+    transform: rotate(120deg);
+  }
+  
+  span:nth-child(8) {
+    transform: rotate(140deg);
+  }
+  
+  span:nth-child(9) {
+    transform: rotate(1600deg);
+  }
+  
+  .wheels .inside {
+    position: absolute;
+    border: 10px solid gray;
+    border-radius: 50%;
+    height: 125px;
+    width: 125px;
+    z-index: 1;
+  }
+  
+  .wheels .outside {
+    position: absolute;
+    border: 15px solid black;
+    border-radius: 50%;
+    height: 150px;
+    width: 150px;
+  }
+  
+  .wheels:nth-child(1) {
+    position: absolute;
+    left: 120px;
+    bottom: 15px;
+  }
+  
+  .wheels:nth-child(2) {
+    position: absolute;
+    left: 500px;
+    bottom: 15px;
+  }
+  
+  .car_bottom {
+    position: absolute;
+    bottom: 94px;
+    left: 305px;
+    border: 5px solid black;
+    border-radius: 20px;
+    height: 20px;
+    width: 180px;
+    background: black;
+  }
+  
+  .car_back1 {
+    position: absolute;
+    left: 46px;
+    bottom: 155px;
+    border: 12px solid black;
+    border-radius: 7px 0 0 0;
+    width: 80px;
+  }
+  
+  .car_back2 {
+    position: absolute;
+    left: 116px;
+    bottom: 156px;
+    border: 10px solid black;
+    background: black;
+    width: 0;
+    height: 54px;
+    transform: skewX(-20deg);
+  }
+  
+  .car_back3 {
+    position: absolute;
+    left: 46px;
+    bottom: 140px;
+    border: 6px solid black;
+    background: black;
+    border-radius: 0 0 10px 5px;
+    width: 79px;
+  }
+  
+  .car_wheel_top1 {
+    position: absolute;
+    left: 126px;
+    bottom: 190px;
+    border: 5px solid black;
+    background-color: black;
+    width: 140px;
+    height: 20px;
+  }
+  
+  .car_wheel_top2 {
+    position: absolute;
+    bottom: 156px;
+    left: 239px;
+    border: 10px solid black;
+    background: black;
+    width: 94px;
+    transform: rotate(54deg);
+  }
+  
+  .car_wheel_top3 {
+    position: absolute;
+    bottom: 122px;
+    left: 305px;
+    border: 5px solid black;
+    background-color: black;
+    width: 179px;
+    height: 20px;
+  }
+  
+  .car_wheel_top4 {
+    position: absolute;
+    bottom: 156px;
+    left: 458px;
+    border: 10px solid black;
+    background: black;
+    width: 94px;
+    transform: rotate(-54deg);
+  }
+  
+  .car_wheel_top5 {
+    position: absolute;
+    left: 524px;
+    bottom: 190px;
+    border: 5px solid black;
+    background-color: black;
+    width: 135px;
+    height: 20px;
+  }
+  
+  .car_front1 {
+    position: absolute;
+    left: 653px;
+    bottom: 162px;
+    border: 5px solid black;
+    background: black;
+    width: 15px;
+    height: 46px;
+    transform: rotate(-20deg);
+  }
+  
+  .car_front2 {
+    position: absolute;
+    left: 662px;
+    bottom: 160px;
+    border: 12px solid black;
+    border-radius: 0 10px 0 0;
+    background: black;
+    width: 34px;
+  }
+  
+  .car_front3 {
+    position: absolute;
+    left: 662px;
+    bottom: 147px;
+    border: 5px solid black;
+    border-radius: 0 0 10px 10px;
+    background: black;
+    width: 34px;
+  }
+  
+  .car_body1 {
+    position: absolute;
+    left: 80px;
+    bottom: 187px;
+    border: 5px solid red;
+    background: red;
+    width: 33px;
+    height: 46.5px;
+    transform: skewY(-10deg) rotate(10deg);
+  }
+  
+  .car_body2 {
+    position: absolute;
+    left: 107px;
+    bottom: 187px;
+    border: 5px solid red;
+    background-color: red;
+    width: 0px;
+    height: 40px;
+    transform: rotate(21deg);
+  }
+  
+  .car_body3 {
+    position: absolute;
+    left: 90px;
+    bottom: 217px;
+    border: 5px solid red;
+    background-color: red;
+    width: 198px;
+    height: 17px;
+  }
+  
+  .car_body4 {
+    position: absolute;
+    left: 290px;
+    bottom: 146px;
+    border: 5px solid red;
+    background-color: red;
+    width: 15px;
+    height: 90px;
+    transform: rotate(-36deg);
+  }
+  
+  .car_body5 {
+    position: absolute;
+    left: 318px;
+    bottom: 149px;
+    border: 10px solid red;
+    border-color: transparent transparent red transparent;
+    width: 155px;
+    height: 15px;
+  }
+  
+  .car_body6 {
+    position: absolute;
+    left: 457px;
+    bottom: 150px;
+    border: 5px solid red;
+    background-color: red;
+    height: 82px;
+    width: 15px;
+  }
+  
+  .car_body7 {
+    position: absolute;
+    left: 486px;
+    bottom: 146px;
+    border: 5px solid red;
+    background-color: red;
+    height: 90px;
+    width: 15px;
+    transform: rotate(36deg);
+  }
+  
+  .car_body8 {
+    position: absolute;
+    left: 446px;
+    bottom: 188px;
+    border-left: 40px solid transparent;
+    border-right: 20px solid transparent;
+    border-bottom: 30px solid red;
+    height: 0;
+    width: 0;
+    transform: rotate(-53deg);
+  }
+  
+  .car_body9 {
+    position: absolute;
+    left: 457px;
+    bottom: 217px;
+    border: 5px solid red;
+    background-color: red;
+    height: 17px;
+    width: 185px;
+  }
+  
+  .car_body10 {
+    position: absolute;
+    left: 613px;
+    bottom: 217px;
+    border-left: 30px solid transparent;
+    border-right: 13px solid transparent;
+    border-bottom: 16px solid red;
+    height: 0px;
+    width: 0px;
+  }
+  
+  .third_wheel {
+    position: absolute;
+    left: 17px;
+    bottom: 200px;
+    border: 5px solid black;
+    border-radius: 15px;
+    background-color: black;
+    height: 135px;
+    width: 65px;
+    transform: rotate(10deg);
+  }
+  
+  .car_window1 {
+    position: absolute;
+    left: 123px;
+    bottom: 240px;
+    border: 5px solid black;
+    background-color: black;
+    height: 95px;
+    width: 165px;
+  }
+  
+  .car_window2 {
+    position: absolute;
+    left: 109px;
+    bottom: 240px;
+    border-left: 15px solid transparent;
+    border-right: 5px solid transparent;
+    border-bottom: 95px solid black;
+  }
+  
+  .car_window3 {
+    position: absolute;
+    left: 135.5px;
+    bottom: 253px;
+    border: 5px solid white;
+    background-color: white;
+    height: 70px;
+    width: 140px;
+  }
+  
+  .car_window4 {
+    position: absolute;
+    left: 125.5px;
+    bottom: 253px;
+    border-left: 11px solid transparent;
+    border-right: 5px solid transparent;
+    border-bottom: 70px solid white;
+  }
+  
+  .car_door1 {
+    position: absolute;
+    left: 294px;
+    bottom: 192px;
+    border: 5px solid red;
+    background-color: red;
+    height: 116.5px;
+    width: 157.5px;
+    transform: skewY(19deg);
+  }
+  
+  .car_door2 {
+    position: absolute;
+    left: 315px;
+    bottom: 165px;
+    border: 5px solid red;
+    background-color: red;
+    height: 171px;
+    width: 117px;
+    transform: skewX(13deg);
+  }
+  
+  .car_door3 {
+    position: absolute;
+    left: 339.5px;
+    bottom: 167.5px;
+    border: 5px solid red;
+    background-color: red;
+    height: 165px;
+    width: 66.5px;
+    transform: rotate(54deg) skewX(8.5deg);
+  }
+  
+  .car_door_window1 {
+    position: absolute;
+    bottom: 276px;
+    left: 305px;
+    border: 5px solid white;
+    background-color: white;
+    height: 50px;
+    width: 100px;
+  }
+  
+  .car_door_window2 {
+    position: absolute;
+    bottom: 276px;
+    left: 405px;
+    border-left: 0px solid transparent;
+    border-right: 37px solid transparent;
+    border-bottom: 50.5px solid white;
+  }
+  
+  .car_door_bolt1 {
+    position: absolute;
+    left: 420px;
+    border: 3px solid black;
+    background-color: red;
+    height: 15px;
+    width: 25px;
+  }
+  
+  .car_door_bolt2 {
+    position: absolute;
+    left: 425px;
+    border: 3.5px solid black;
+    border-radius: 50%;
+    box-shadow: 9.5px 0px black;
+  }
+  
+  .car_door_bolt3 {
+    position: absolute;
+    left: 420px;
+    bottom: 185px;
+    border: 3px solid black;
+    background-color: red;
+    height: 15px;
+    width: 25px;
+  }
+  
+  .car_door_bolt4 {
+    position: absolute;
+    left: 425px;
+    bottom: 190px;
+    border: 3.5px solid black;
+    border-radius: 50%;
+    box-shadow: 9.5px 0px black;
+  }
+  
+  .car_door_handle1 {
+    position: absolute;
+    left: 315px;
+    border: 3.5px solid white;
+    border-radius: 50%;
+    background-color: black;
+    height: 33px;
+    width: 33px;
+  }
+  
+  .car_door_handle2 {
+    position: absolute;
+    left: 310px;
+    border: 3px solid black;
+    border-radius: 10px;
+    background-color: white;
+    height: 10px;
+    width: 42px;
+  }
+  
+  .car_top1 {
+    position: absolute;
+    left: 89.5px;
+    bottom: 240px;
+    border: 5px solid black;
+    background-color: black;
+    width: 13.5px;
+    height: 20px;
+    transform: skew(-10deg);
+  }
+  
+  .car_top2 {
+    position: absolute;
+    left: 95px;
+    bottom: 240px;
+    border: 15px solid black;
+    border-top: 20px solid black;
+    border-color: black transparent transparent black;
+    height: 120px;
+    width: 319px;
+    transform: skewY(-10deg) rotate(10deg);
+  }
+  
+  .car_top3 {
+    position: absolute;
+    left: 402px;
+    bottom: 340.5px;
+    border-left: 15px solid transparent;
+    border-right: 10px solid transparent;
+    border-bottom: 20px solid black;
+  }
+  
+  .car_top4 {
+    position: absolute;
+    bottom: 247px;
+    left: 443px;
+    border: 5px solid red;
+    background-color: red;
+    height: 120px;
+    width: 15px;
+    transform: rotate(-36deg);
+  }
+  
+  .car_top5 {
+    position: absolute;
+    left: 457px;
+    bottom: 240px;
+    border-left: 52px solid red;
+    border-right: 60px solid transparent;
+    border-top: 71px solid transparent;
+  }
+  
+  .car_top6 {
+    position: absolute;
+    left: 511px;
+    bottom: 240px;
+    border: 5px solid red;
+    background-color: red;
+    height: 15px;
+    width: 120px;
+    transform: skew(40deg);
+  }
+  
+  .car_top7 {
+    position: absolute;
+    bottom: 368px;
+    left: 112px;
+    border: 5px solid black;
+    background-color: black;
+    height: 27px;
+    width: 200px;
+    transform: skewX(-10deg);
+  }
+  
+  .car_top8 {
+    position: absolute;
+    bottom: 368px;
+    left: 265px;
+    border-left: 50px solid transparent;
+    border-right: 19px solid transparent;
+    border-bottom: 27px solid black;
+  }
+  
+  .car_top9 {
+    position: absolute;
+    bottom: 341px;
+    left: 389px;
+    border: 5px solid black;
+    background-color: black;
+    height: 20px;
+    width: 30px;
+    transform: skewX(-17deg);
+  }
+  
+  .car_coverup1 {
+    position: absolute;
+    left: 114px;
+    bottom: 195px;
+    border: 5px solid grey;
+    background-color: grey;
+    height: 200px;
+    width: 200px;
+    z-index: -1;
+  }
+  
+  .car_coverup2 {
+    position: absolute;
+    left: 248px;
+    bottom: 295px;
+    border: 5px solid grey;
+    background-color: grey;
+    height: 100px;
+    width: 100px;
+    transform: skewX(34deg);
+    z-index: -1;
+  }
+  
+  .car_coverup3 {
+    position: absolute;
+    left: 325px;
+    bottom: 211px;
+    border: 5px solid grey;
+    background-color: grey;
+    height: 150px;
+    width: 150px;
+    transform: skewX(36deg);
+    z-index: -1;
+  }
+  
+  .car_coverup4 {
+    position: absolute;
+    left: 100px;
+    bottom: 215px;
+    border: 5px solid grey;
+    background-color: grey;
+    height: 40px;
+    width: 543px;
+    transform: skewX(39deg);
+    z-index: -1;
+  }
+  
+  .car_coverup5 {
+    position: absolute;
+    left: 110px;
+    bottom: 190px;
+    border: 5px solid grey;
+    background-color: grey;
+    height: 25px;
+    width: 553px;
+    transform: skewX(17deg);
+    z-index: -1;
+  }
+  
+  .car_coverup6 {
+    position: absolute;
+    left: 661px;
+    bottom: 147px;
+    border: 5px solid grey;
+    border-radius: 10px;
+    background-color: grey;
+    height: 36px;
+    width: 35px;
+    z-index: -1;
+  }
+  
+  .car_coverup7 {
+    position: absolute;
+    left: 125px;
+    bottom: 20px;
+    border: 5px solid grey;
+    background-color: grey;
+    border-radius: 50%;
+    height: 160px;
+    width: 160px;
+    z-index: -1;
+  }
+  
+  .car_coverup8 {
+    position: absolute;
+    left: 505px;
+    bottom: 20px;
+    border: 5px solid grey;
+    background-color: grey;
+    border-radius: 50%;
+    height: 160px;
+    width: 160px;
+    z-index: -1;
+  }
+  
+  .car_coverup9 {
+    position: absolute;
+    left: 305px;
+    bottom: 94px;
+    border: 5px solid grey;
+    border-radius: 0 0 10px 10px;
+    background-color: grey;
+    height: 150px;
+    width: 180px;
+    z-index: -1;
+  }
+  
+  .car_coverup10 {
+    position: absolute;
+    left: 45px;
+    bottom: 140px;
+    border: 5px solid grey;
+    background-color: grey;
+    border-radius: 10px 0 10px 10px;
+    height: 40px;
+    width: 81px;
+    z-index: -1;
+  }
+  
+  .car_coverup11 {
+    position: absolute;
+    left: 40px;
+    bottom: 223px;
+    border: 5px solid grey;
+    background-color: grey;
+    border-radius: 15px;
+    height: 70px;
+    width: 100px;
+    transform: rotate(10deg);
+    z-index: -1;
+  }
+  
+  .car_coverup12 {
+    position: absolute;
+    left: 91px;
+    bottom: 145px;
+    border: 5px solid grey;
+    background-color: grey;
+    height: 250px;
+    width: 50px;
+    transform: skewX(-10deg);
+    z-index: -1;
+  }
+  
+  .car_coverup13 {
+    position: absolute;
+    left: 250px;
+    bottom: 142px;
+    border: 5px solid grey;
+    background-color: grey;
+    height: 170px;
+    width: 170px;
+    transform: rotate(54deg);
+    z-index: -1;
+  }
+  
+  .car_coverup14 {
+    position: absolute;
+    left: 387px;
+    bottom: 122px;
+    border: 5px solid grey;
+    background-color: grey;
+    height: 170px;
+    width: 110px;
+    transform: rotate(-54deg);
+    z-index: -1;
+  }
+  .road {
+    position: absolute;
+    bottom: 0;
+    background-color: rgb(70, 70, 70);
+    height: 290px;
+    width: 100%;
+    z-index: -3;
+  }
+  .road::before {
+    content: "";
+    position: absolute;
+    bottom: 70px;
+    width: 100%;
+    height: 15px;
+    background: linear-gradient(
+      90deg,
+      #fff,
+      #fff 50%,
+      transparent 50%,
+      transparent 100%
+    );
+    background-size: 500px;
+    animation: animate_road 0.5s linear infinite;
+  }
+  @keyframes animate_road {
+    0% {
+      background-position: 500px 0px;
+    }
+    100% {
+      background-position: 0px 0px;
+    }
+  }
+  .road::after {
+    content: "";
+    position: absolute;
+    bottom: 240px;
+    background-color: white;
+    height: 20px;
+    width: 100%;
+  }
+  .road_side {
+    position: absolute;
+    bottom: 339.5px;
+    border: 25px solid black;
+    background-color: silver;
+    height: 60px;
+    width: 1800px;
+    z-index: -4;
+    animation: animate_road_side 0.2s linear infinite;
+  }
+  @keyframes animate_road_side {
+    0% {
+      left: 0;
+    }
+    100% {
+      left: -200px;
+    }
+  }
+  .road_side i {
+    position: absolute;
+    border: 9px solid black;
+    background-color: silver;
+    height: 105px;
+    width: 20px;
+  }
+  i:nth-child(1) {
+    left: 0px;
+  }
+  i:nth-child(2) {
+    left: 200px;
+  }
+  i:nth-child(3) {
+    left: 400px;
+  }
+  i:nth-child(4) {
+    left: 600px;
+  }
+  i:nth-child(5) {
+    left: 800px;
+  }
+  i:nth-child(6) {
+    left: 1000px;
+  }
+  i:nth-child(7) {
+    left: 1200px;
+  }
+  i:nth-child(8) {
+    left: 1400px;
+  }
+  i:nth-child(9) {
+    left: 1600px;
+  }
+  .scenery {
+    position: absolute;
+    bottom: 280px;
+    left: 0;
+    background-color: skyblue;
+    height: 460px;
+    width: 1700px;
+    z-index: -5;
+    animation: animate_scenery 10s linear infinite;
+  }
+  @keyframes animate_scenery {
+    0% {
+      left: 0;
+    }
+    100% {
+      left: -164px;
+    }
+  }
+  .sea {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    background-color: rgb(30, 190, 250);
+    width: 100%;
+    height: 200px;
+  }
+  .mountain1 {
+    position: absolute;
+    left: 0;
+    border-left: 750px solid rgb(255, 145, 0);
+    border-right: 50px solid transparent;
+    border-top: 265px solid transparent;
+    z-index: -1;
+  }
+  .sun {
+    position: absolute;
+    left: 800px;
+    bottom: 100px;
+    background-color: yellow;
+    border: 5px solid yellow;
+    border-radius: 50%;
+    width: 250px;
+    height: 250px;
+    z-index: -1;
+  }
+  .mountain2 {
+    position: absolute;
+    right: 0;
+    border-left: 50px solid transparent;
+    border-right: 550px solid rgb(255, 145, 0);
+    border-top: 265px solid transparent;
+    z-index: -1;
+  }
+  

@@ -1,0 +1,288 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.airplaneAnimation {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+
+    background-color: #caf0f8;
+    overflow: hidden;
+}
+
+.plane {
+    position: relative;
+    left: 100px;
+    top: 75px;
+    animation: fly 4s linear infinite;
+}
+
+@keyframes fly {
+    0% {
+        transform: translateY(30px);
+    }
+
+    25% {
+        transform: translateY(90px);
+    }
+
+    50% {
+        transform: translateY(30px);
+    }
+
+    75% {
+        transform: translateY(90px);
+    }
+
+    100% {
+        transform: translateY(30px);
+    }
+}
+
+.main {
+    position: absolute;
+    width: 220px;
+    height: 40px;
+    background-color: #F3E5F5;
+    top: 100px;
+    left: 100px;
+    border-radius: 0 100px 30px 100px;
+    overflow: hidden;
+    box-shadow: inset -10px -10px rgba(0, 0, 0, 0.2);
+    z-index: 2;
+}
+
+.main:before,
+.main:after {
+    content: "";
+    position: absolute;
+    background-color: #42A5F5;
+    top: 10px;
+}
+
+.main:before {
+    width: 40px;
+    height: 10px;
+    border-radius: 0 0 0 30px;
+    left: 190px;
+}
+
+.main:after {
+    width: 5px;
+    height: 10px;
+    border-radius: 20px;
+    left: 160px;
+    box-shadow: -10px 0 #42A5F5, -20px 0 #42A5F5, -30px 0 #42A5F5, -40px 0 #42A5F5, -50px 0 #42A5F5, -60px 0 #42A5F5, -70px 0 #42A5F5, -80px 0 #42A5F5, -90px 0 #42A5F5, -100px 0 #42A5F5, -110px 0 #42A5F5, -120px 0 #42A5F5;
+}
+
+.wingOne {
+    position: absolute;
+    width: 20px;
+    border-right: 20px solid transparent;
+    border-left: 20px solid transparent;
+    border-top: 80px solid #0077b6;
+    height: 0;
+    top: 115px;
+    left: 160px;
+    transform: skew(-45deg) rotateX(30deg);
+    z-index: 4;
+}
+
+.wingTwo {
+    position: absolute;
+    width: 20px;
+    border-right: 20px solid transparent;
+    border-left: 20px solid transparent;
+    border-bottom: 80px solid #023e8a;
+    height: 0;
+    top: 55px;
+    left: 160px;
+    transform: skew(45deg) rotateX(30deg);
+}
+
+.wingTwo:after {
+    content: "";
+    position: absolute;
+    width: 20px;
+    border-right: 15px solid transparent;
+    border-left: 15px solid transparent;
+    border-bottom: 35px solid #0077b6;
+    height: 0;
+    left: -100px;
+    top: 29px;
+}
+
+.wingOne:after {
+    content: "";
+    position: absolute;
+    width: 20px;
+    height: 25px;
+    background-color: #0077b6;
+    top: -105px;
+    left: -140px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+.wingTwo:before {
+    content: "";
+    position: absolute;
+    width: 20px;
+    height: 25px;
+    background-color: #023e8a;
+    left: -80px;
+    top: 35px;
+    transform: skew(-55deg);
+}
+
+.clouds {
+    position: absolute;
+    top: 50px;
+    left: 100px;
+}
+
+@keyframes cloud {
+    from {
+        top: -150px;
+
+    }
+
+    to {
+        top: 400px;
+
+    }
+}
+
+.cloud1,
+.cloud2,
+.cloud3,
+.cloud4,
+.cloud5,
+.cloud6,
+.cloud7 {
+    position: absolute;
+    width: 50px;
+    height: 40px;
+    background-color: #fff;
+    border-radius: 100px 100px 0 0;
+    transform: rotate(-30deg)
+}
+
+.cloud1 {
+    top: 0;
+    left: 0;
+    animation: cloud .5s linear infinite reverse;
+}
+
+.cloud2 {
+    top: 50px;
+    left: 100px;
+    animation: cloud .7s linear infinite reverse;
+}
+
+.cloud3 {
+    top: 400px;
+    right: 200px;
+    animation: cloud 8s linear infinite reverse;
+}
+
+.cloud4 {
+    top: 320px;
+    left: 300px;
+    animation: cloud .8s linear infinite reverse;
+}
+
+.cloud5 {
+    top: 240px;
+    left: 250px;
+    animation: cloud .4s linear infinite reverse;
+}
+
+.cloud6 {
+    top: 160px;
+    left: 59px;
+    animation: cloud .7s linear infinite reverse;
+}
+
+.cloud7 {
+    top: 80px;
+    left: 50px;
+    animation: cloud .6s linear infinite reverse;
+}
+
+.cloud1:before,
+.cloud2:before,
+.cloud3:before,
+.cloud4:before,
+.cloud5:before,
+.cloud6:before,
+.cloud7:before {
+    content: "";
+    position: absolute;
+    width: 34px;
+    height: 27.5px;
+    background-color: #fff;
+    border-radius: 140px 140px;
+    left: -23px;
+    top: 12.5px;
+    box-shadow: 65px 0 #fff;
+}
+
+
+.pollution {
+    position: absolute;
+    background-color: #E65100;
+    top: 130px;
+    left: 65px;
+    width: 30px;
+    height: 10px;
+    border-radius: 20px;
+    opacity: 0;
+    animation: up 1s linear infinite;
+}
+
+.pollution:before,
+.pollution:after {
+    content: "";
+    position: absolute;
+    background-color: #E65100;
+    border-radius: 20px;
+    opacity: 0;
+    width: 30px;
+    height: 10px;
+}
+
+.pollution:after {
+    top: 10px;
+    left: -25px;
+    animation: up 2s linear infinite;
+}
+
+.pollution:before {
+    top: -10px;
+    left: -35px;
+    animation: up 3s linear infinite;
+
+}
+
+@keyframes up {
+    20% {
+        opacity: 0.7;
+    }
+    35% {
+        left: 100px;
+         opacity: 0.7;
+    }
+
+    70% {
+        left: 70px;
+         opacity: 0;
+    }
+}
+
+.pln {
+    transform: rotate(30deg)
+}
